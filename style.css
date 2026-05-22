@@ -1,0 +1,56 @@
+* {
+  margin: 0;
+  box-sizing: border-box;
+  font-family: "Outfit", sans-serif;
+}
+
+img {
+  width: 100%;
+  height: auto;
+  border-radius: 8px;
+  padding-top: 24px;
+}
+
+body {
+  background-color: #0d192c;
+  display: grid;
+  grid-template-columns: 1fr;
+  grid-template-rows: auto;
+  place-items: center;
+  height: 100vh;
+}
+
+.attribution {
+  position: fixed;
+  bottom: 0;
+}
+
+/* MAIN */
+
+main {
+  display: grid;
+  grid-template-columns: 1fr;
+  place-items: center;
+  width: 375px;
+  height: 667px;
+  background-color: #15263f;
+  border-radius: 8px;
+  padding: 0 24px;
+  object-fit: cover;
+}
+
+h1 {
+  color: #fff;
+  place-self: start;
+  padding-top: 25px;
+}
+
+.main_copy {
+  color: #8bacd9;
+  font-feature-settings: "liga" off, "clig" off;
+  font-family: Outfit;
+  font-size: 18px;
+  font-style: normal;
+  font-weight: 300;
+  line-height: 26px;
+}
